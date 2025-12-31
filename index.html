@@ -45,14 +45,6 @@
         <li>Item Two</li>
     </ul>
 
-    <div class="cursor-box pointer">Pointer</div>
-    <div class="cursor-box move">Move</div>
-    <div class="cursor-box text">Text</div>
-    <div class="cursor-box wait">Wait</div>
-    <div class="cursor-box help">Help</div>
-    <div class="cursor-box not">Not Allowed</div>
-    <div class="cursor-box zoom-in">Zoom In</div>
-    <div class="cursor-box zoom-out">Zoom Out</div>
 
     <section class="static">
         <p>This is a static positioned paragraph (default).</p>
@@ -99,6 +91,176 @@
         <li>Banana</li>
         <li>Cherry</li>
     </ul>
-</body>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .visibility-section {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .image-box {
+            position: relative;
+            width: 200px;
+            height: 150px;
+            border: 2px solid #000;
+            cursor: pointer;
+        }
+
+        .image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            visibility: visible;
+        }
+
+        .text-box {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #333;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            visibility: hidden;
+            font-size: 18px;
+        }
+
+        /* Hover effect */
+        .image-box:hover img {
+            visibility: hidden;
+        }
+
+        .image-box:hover .text-box {
+            visibility: visible;
+        }
+    </style>
+    </head>
+
+    <body>
+
+
+
+        </head>
+
+        <body>
+            <!-- 9->(ex. section with three image when user hover on images that hide and show) -->
+
+            <h2 style="text-align:center;">CSS Visibility Property Example</h2>
+
+            <section class="visibility-section">
+
+                <div class="image-box">
+                    <img src="best1.jpg" alt="Image 1">
+                    <div class="text-box">Hidden Image 1</div>
+                </div>
+
+                <div class="image-box">
+                    <img src="picture.jpg" alt="Image 2">
+                    <div class="text-box">Hidden Image 2</div>
+                </div>
+
+                <div class="image-box">
+                    <img src="image.jpg" alt="Image 3">
+                    <div class="text-box">Hidden Image 3</div>
+                </div>
+
+            </section><br><br><br>
+
+            <!-- 10->(ex. create a div that show cursor pointer when user hover on it) -->
+
+
+            <div class="cursor-box pointer">Pointer</div>
+            <div class="cursor-box move">Move</div>
+            <div class="cursor-box text">Text</div>
+            <div class="cursor-box wait">Wait</div>
+            <div class="cursor-box help">Help</div>
+            <div class="cursor-box not">Not Allowed</div>
+            <div class="cursor-box zoom-in">Zoom In</div>
+            <div class="cursor-box zoom-out">Zoom Out</div>
+
+
+            <!-- 11 -->
+
+
+            <div class="row">
+                <div class="image-container1">
+                    <img src="picture.jpg" class="original" alt="Original">
+                    Original
+                </div>
+
+                <div class="image-container1">
+                    <img src="image.jpg" class="brightness" alt="Brightness">
+                    Brightness
+                </div>
+
+                <div class="image-container1">
+                    <img src="best1.jpg" class="blur" alt="Blur">
+                    Blur
+                </div>
+
+                <div class="image-container1">
+                    <img src="image.jpg" class="sepia" alt="Sepia">
+                    Sepia
+                </div>
+
+                <div class="image-container1">
+                    <img src="image.jpg" class="grayscale" alt="Grayscale">
+                    Grayscale
+                </div>
+
+                <div class="image-container1">
+                    <img src="image.jpg" class="hue-rotate" alt="Hue Rotate">
+                    Hue Rotate
+                </div>
+
+                <div class="image-container1">
+                    <img src="image.jpg" class="contrast" alt="Contrast">
+                    Contrast
+                </div>
+
+                <div class="image-container1">
+                    <img src="best1.jpg" class="drop-shadow" alt="Drop Shadow">
+                    Drop Shadow
+                </div>
+
+                <div class="image-container1">
+                    <img src="image.jpg" class="saturate" alt="Saturate">
+                    Saturate
+                </div>
+            </div>
+
+            <!-- 13 -->
+
+
+            <div class="color-box hex">Hex Color </div>
+            <div class="color-box rgb">RGB Color </div>
+            <div class="color-box rgba">RGBA Color </div>
+            <div class="color-box hsl">HSL Color </div>
+            <div class="color-box hsla">HSLA Color </div>
+            <div class="color-box name">Color Name (gold)</div>
+
+            <!-- 14 -> All CSS Selectors like element selector, class selector, group selecors, universal selector, id selector-->
+            <p class="selector">
+            <div>
+
+            </div>
+            </p>
+
+
+
+
+
+
+        </body>
 
 </html>
